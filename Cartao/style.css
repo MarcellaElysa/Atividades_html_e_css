@@ -1,0 +1,38 @@
+body {
+    font-family: 'Verdana', sans-serif;
+    background-color: #f7d579de; /* Fundo azul bem suave (quase branco) */
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    margin: 0;
+}
+
+.cartao-container {
+    background-color: #f3f947d8; /* Fundo branco para o cartão */
+    width: 350px;
+    text-align: center;
+    /* Box Model */
+    border: 2px solid #f5e192c7; /* Borda em azul médio */
+    padding: 30px; /* Preenchimento interno */
+    margin: 20px; 
+    border-radius: 10px;
+    box-shadow: 5px 5px 15px rgba(0, 0, 0, 0.1); /* Sombra mais sutil */
+}
+
+.nome-completo {
+    color: #47c531; /* verde escuro para o nome */
+    font-size: 2em;
+    margin-bottom: 10px;
+}
+
+.cargo {
+    color: #a4c05f; /* verde médio para o cargo */
+    font-size: 1.1em;
+    margin-bottom: 20px;
+}
+
+.contato {
+    color: #9be348c9; /* verde vibrante para o contato */
+    font-size: 0.9em;
+}
